@@ -1,0 +1,12 @@
+[
+  {
+    "transaction_id": "T1001",
+    "account_id": "A001",
+    "amount": 5000
+  },
+  {
+    "transaction_id": "T1002",
+    "account_id": "A001",
+    "amount": -1200
+  }
+]

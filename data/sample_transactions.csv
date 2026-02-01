@@ -1,0 +1,5 @@
+transaction_id,account_id,amount,transaction_type,transaction_date
+T1001,A001,5000,CREDIT,2024-01-10
+T1002,A001,-1200,DEBIT,2024-01-11
+T1003,A002,10000,CREDIT,2024-01-12
+T1004,A003,-3000,DEBIT,2024-01-13
